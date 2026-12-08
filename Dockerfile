@@ -1,4 +1,4 @@
-FROM  golang:1.27.3-trixie AS builder
+FROM  golang:1.27.5-trixie AS builder
 
 ARG BUILDPLATFORM
 ARG TARGETOS

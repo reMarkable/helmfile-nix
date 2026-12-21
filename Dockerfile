@@ -10,7 +10,7 @@ ADD . .
 RUN CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH} go build -ldflags="-X main.version=${HF_VERSION} -w -s" -o helmfile-nix .
 
 
-FROM ghcr.io/remarkable/helmfile-nix/nix-alpine:main@sha256:ef5adf569ced54dd0a05581f0c686e3afbaa5ddef76fd374cd5f1a1a537ac69a
+FROM ghcr.io/remarkable/helmfile-nix/nix-alpine:main@sha256:3eee204ab27ba702a02cb392f12476c82b062b4fe1bb3c8d9dd7b5776be328ac
 
 ARG TARGETOS
 ARG TARGETARCH
